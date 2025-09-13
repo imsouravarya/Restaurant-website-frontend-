@@ -1,0 +1,282 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.html.body{
+    line-height: 1.4;
+    font-weight: 300;
+}
+.nav{
+    width: 100%;
+    height: 60px;
+}
+.mainDiv{
+    height: 70px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* position: fixed; */
+    background-color: #407088;
+}
+.nav-logo{
+    background-repeat: no-repeat;
+    padding-left: 20px;
+
+}
+
+.nav-bar{
+    font-size: 1.5rem;
+    padding-right: 20px;
+
+}
+
+/* **body** */
+
+.main-body{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background-color: #ececec;
+}
+
+.plate{
+    padding-top: 20px;
+    width: 40%;
+    justify-content: center;
+}
+.plate img {
+    
+    max-width: 100%; 
+    background-size: cover;
+    
+}
+
+.body-text{
+    padding-top: 20px;
+    width: 50%;
+    margin-right: 20px;
+    margin-left: 20px;
+    text-align: center;
+}
+
+.off{
+background-color: green;
+width: 200px;}
+
+.main-heading{
+    font-size: 32px;
+}
+
+.bottom-heading{
+    padding-top: 20px;
+    text-align: justify;
+}
+.explore-now{
+    padding-top: 20px;
+    transition: 0.2 ease-in-out;
+
+}
+.explore-now button{
+    transition: 0.2 ease-in-out;
+    background-color: rgb(27, 203, 21);
+    padding: 5px 10px;
+}
+
+/* RESPONSIVE  */
+
+
+.qualities{
+    display: flex;
+    justify-content: space-between;
+    /* padding-left: 20px;
+    padding-right: 20px; */
+    padding-top: 35px;
+    background-color: #ececec;
+    width: 100%;
+}
+
+.discount{
+    padding-left: 30px;
+}
+.fresh{
+    background-color:#ececec;
+}
+
+.delivery{
+    padding-right: 30px;
+}
+
+.bottom{
+    height: 50px;
+    text-align: center;
+    background: #ececec;
+    width: 100%;
+
+}
+
+.menu-button{
+    width: 100%;
+}
+
+.menu-button button{
+    width: 200px;
+    border: 0.4px;
+    height: 40px;
+    margin-top: 30px;
+    background-color: #407088;
+    font-size: 24px;
+
+}
+.menu-button button:hover{
+    transition: 2sec ease-in-out;
+    transform: scale(1.2);
+}
+@media(max-width:786px){
+    .main-body{
+        flex-direction: column;
+    }
+    .body-text{
+        justify-content: space-between;
+        width: 100%;
+    }
+    .off{
+        margin-bottom: 20px;
+    }
+    .qualities{
+        flex-direction: column;
+        align-items: center;
+    }
+    .info{
+        flex-direction: column;
+        background-color:aliceblue;
+    }
+}
+
+.discount:hover{
+    transform:scale(1.2);
+    transition: 0.2sec ease-in-out;
+
+}
+.fresh:hover{
+    transition: 0.2sec ease-in-out;
+    transform:scale(1.2);
+}
+.delivery:hover{
+    transition: 0.2sec ease-in-out;
+    transform:scale(1.2);}
+.explore-menu{
+    padding-top: 35px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color:#ececec;
+}
+
+.menu-heading{
+    text-align: center;
+    padding-bottom: 20px;
+    width: 100%;
+}
+
+
+
+
+
+.item1{
+    grid-area: I1;
+}
+.item2{
+    grid-area: I2;
+}
+.item3{
+    grid-area: I3;
+}
+.item4{
+    grid-area: I4;
+}
+.item5{
+    grid-area: I5;
+}
+.item6{
+    grid-area: I6;
+}
+.item7{
+    grid-area: I7;
+}
+
+.menu-images{
+    padding-bottom: 20px;
+    background-color:white;
+    display: grid;
+    gap: 10px;
+    grid-template-areas: 
+    "I1 I1 I2 I3"
+    "I1 I1 I2 I7"
+    "I4 I5 I6 I7";
+}
+
+.hello{
+    border-radius: 5px;
+    transition: 0.2sec ease-in-out;
+    width: 100%;
+    height: 100%;
+}
+
+.hello:hover{
+    transform:scale(1.04);
+    transition: 0.2sec ease-in-out;
+}
+
+.info{
+    display: flex;
+    height: 200px;
+    justify-content: space-evenly;
+    gap: 20px;
+    background-color: #407088;
+    padding-top: 30px;
+
+}
+.footer-logo{
+    justify-content: center;
+}
+
+.link{
+    padding-top: 5px;
+
+}
+
+
+.support{
+    padding-top: 5px;
+}
+
+.join{
+    text-align: center;
+}
+
+.logos{
+    text-align: center;
+    word-spacing: 25px;
+    padding-top: 5px;
+    font-size: 20px;
+}
+
+ul {
+    list-style-type: none; /* Removes bullet points */
+    padding-left: 0; /* Removes the default padding */
+}
+
+
+ul li {
+    margin-bottom: 10px;}
+
+.support h3{
+    padding-bottom: 10px;
+}
+
+.link h3{
+    padding-bottom: 10px;
+}
